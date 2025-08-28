@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Custom text style attributes -->
+    <declare-styleable name="TextStyles">
+        <attr name="bodyTextSize" format="dimension" />
+        <attr name="captionTextSize" format="dimension" />
+        <attr name="textColorPrimary" format="color" />
+        <attr name="textColorSecondary" format="color" />
+    </declare-styleable>
+
+    <!-- Music player specific attributes -->
+    <declare-styleable name="MusicPlayer">
+        <attr name="songTitleStyle" format="reference" />
+        <attr name="artistNameStyle" format="reference" />
+        <attr name="albumInfoStyle" format="reference" />
+    </declare-styleable>
+</resources>
